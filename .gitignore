@@ -1,0 +1,26 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+pubspec.lock
+/.idea/
+.vscode/
+
+# Build outputs
+/build/
+
+# iOS
+Pods/
+Runner.xcworkspace/
+
+# Android
+/android/.gradle/
+/.gradle/
+local.properties
+
+# Generated files
+**.iml
+*.ipr
+*.iws
+
+# Suggested by Flutter
+flutter_*.png
